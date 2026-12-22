@@ -1,0 +1,11 @@
+from django.shortcuts import render
+from django.http import HttpResponse
+# Create your views here.
+
+
+def captain(request):
+    return HttpResponse('Virat kohli')
+
+def viceCaptain(request):
+    return HttpResponse('AB Devillers')
+    
